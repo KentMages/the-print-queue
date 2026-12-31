@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>The Print Queue</title>
+<link>https://kentmages.github.io/the-print-queue/</link>
+<atom:link href="https://kentmages.github.io/the-print-queue/feed.xml" rel="self" type="application/rss+xml"/>
+<language>en-us</language>
+<description>The week in additive manufacturing, covered the way an operator cares about it — full-color printing, figurines, photo-to-3D, OEM moves, materials and post-processing. Hosted by Trixie with Alex.</description>
+<itunes:author>Trixie</itunes:author>
+<itunes:summary>The week in additive manufacturing, covered the way an operator cares about it — full-color printing, figurines, photo-to-3D, OEM moves, materials and post-processing. Hosted by Trixie with Alex.</itunes:summary>
+<itunes:image href="https://kentmages.github.io/the-print-queue/cover.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:category text="Technology"/>
+<lastBuildDate>Thu, 31 Dec 2026 07:56:40 -0000</lastBuildDate>
+<item>
+<title>The Print Queue — This Week in Additive: A Photo Is Now a Figurine</title>
+<description>Figura 3D turns a single photo into a figurine, a two-day sub-$500 multicolor printer, big-format pellet printing goes open, and the rest of the week in additive — with an eye on what it means for a full-color print shop.</description>
+<pubDate>Thu, 31 Dec 2026 07:36:17 -0000</pubDate>
+<enclosure url="https://kentmages.github.io/the-print-queue/2026-12-31.mp3" length="10000108" type="audio/mpeg"/>
+<guid isPermaLink="false">pq-2026-12-31</guid>
+<itunes:duration>8:52</itunes:duration>
+</item>
+</channel>
+</rss>
